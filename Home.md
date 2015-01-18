@@ -11,4 +11,4 @@ So the Orange Ideas are Best link about actually looks like this when you edit t
 More information about GitHub Wikis: https://help.github.com/categories/wiki/
 
 ===
-- Start a global, online Seth community
+- Start a global, online [[Seth Community]]
