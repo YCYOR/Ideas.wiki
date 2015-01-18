@@ -1,5 +1,0 @@
-Welcome to the Ideas wiki!
-
-Each Idea should a link to its own /wiki/ page.
-
-Like this
