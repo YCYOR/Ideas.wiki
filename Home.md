@@ -9,3 +9,6 @@ So the Orange Ideas are Best link about actually looks like this when you edit t
 > [[Orange Ideas are Best\]\]
 
 More information about GitHub Wikis: https://help.github.com/categories/wiki/
+
+===
+- Start a global, online Seth community
