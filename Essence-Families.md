@@ -4,5 +4,6 @@
 * Expanded by [Elias](http://eliasweb.org)
 
 |Family|Color|Description|
-|----|
+|------|-----|------------------------------------------------|
 |Milumet|Red|Spiritual - Mystic|
+|Sumafi|Pink(Rose)|Seers|
