@@ -15,4 +15,5 @@
 |Borledim|Pink|Parents -- Earth Stock|
 |Sumafi|Black(Rose)|Seers -- Teachers|
 
-There is _Intent_ and there is _Alignment_
+
+### There is _Intent_ and there is _Alignment_
