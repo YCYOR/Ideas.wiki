@@ -6,4 +6,12 @@
 |Family|Color|Description|
 |------|-----|------------------------------------------------|
 |Milumet|Red|Spiritual - Mystic|
-|Sumafi|Pink(Rose)|Seers|
+|Gramada|Orange|Orangizers -- Initiators|
+|Vold|Yellow|Reformers|
+|Ilda|Green|Communicators -- Travelers|
+|Sumari|Blue|Artists -- Creatives|
+|Tumold|Indigo|Healers|
+|Zuli|Purple|Physical Expression - Actors - Performers - Athletes|
+|Sumafi|Pink(Rose)|Seers -- Teachers|
+
+There is _Intent_ and there is _Alignment_
