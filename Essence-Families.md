@@ -5,7 +5,7 @@
 
 |Family|Color|Description|
 |------|-----|------------------------------------------------|
-|Milumet|Red|Spiritual - Mystic|
+|Milumet|Red|Spiritual - Mystic - Seeking of truth, Holding of remembrance of essence|
 |Gramada|Orange|Orangizers -- Initiators|
 |Vold|Yellow|Reformers|
 |Ilda|Green|Communicators -- Travelers|
