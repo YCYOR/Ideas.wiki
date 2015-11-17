@@ -12,6 +12,7 @@
 |Sumari|Blue|Artists -- Creatives|
 |Tumold|Indigo|Healers|
 |Zuli|Purple|Physical Expression - Actors - Performers - Athletes|
+|Borledim|Pink|Parents -- Earth Stock|
 |Sumafi|Pink(Rose)|Seers -- Teachers|
 
 There is _Intent_ and there is _Alignment_
