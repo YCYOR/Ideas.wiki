@@ -17,3 +17,4 @@
 
 
 ### There is _Intent_ and there is _Alignment_
+> ### Your will is your intent. -- Seth
