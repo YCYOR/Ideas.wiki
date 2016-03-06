@@ -19,6 +19,8 @@
 ### There is _Intent_ and there is _Alignment_
 > ### Your will is your intent. -- Seth
 
+***
+
 > ### ... the dream world, the mind. and the basic inner universe do exist ... in what we call the value climate of psychological reality.
 
 ### The Laws of the Value Climate of Psychological Reality
